@@ -1,14 +1,60 @@
-# How-to-remove-comma-in-category-axis-label-in-Blazor-chart
+# How to Remove Comma-Separated Indexed Category Axis Labels in Syncfusion Blazor Chart
 
-This article explains how to remove comma in indexed category axis labels in Blazor Chart Component.
+## Overview
 
-**Customize to remove comma in indexed category axis labels in Blazor chart**
+This sample demonstrates how to customize indexed category axis labels in Syncfusion [Blazor Chart](https://www.syncfusion.com/blazor-components/blazor-charts). When multiple series are displayed with an indexed category axis, the chart can generate axis labels that contain multiple category values separated by commas. The sample handles the [`OnAxisLabelRender`](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartEvents.html#Syncfusion_Blazor_Charts_ChartEvents_OnAxisLabelRender) event and modifies the label text so that only the first category value is displayed on the primary X-axis.
 
-To display the x-values of the first series in the axis labels, instead of showing all x-values separated by commas, you can use the [OnAxisLaberRender](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartEvents.html#Syncfusion_Blazor_Charts_ChartEvents_OnAxisLabelRender) event in the **Indexed Category Axis**. This event allows customization of the axis labels according to your preferences.
+This approach helps improve chart readability when multiple series contain different category values but a simplified axis presentation is preferred.
 
-The code snippet below demonstrates how to remove commas from **Indexed Category Axis** labels using the [OnAxisLaberRender](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartEvents.html#Syncfusion_Blazor_Charts_ChartEvents_OnAxisLabelRender) event.
+## Features
 
-**Index.razor**
+- **Category axis label customization** - Demonstrates how to customize category axis labels to control their displayed format.
+- **Comma removal in labels** - Removes comma separators from category axis labels for cleaner and more consistent data presentation.
+- **Custom label formatting** - Applies custom formatting logic to axis labels based on specific visualization requirements.
+- **Improved readability** - Enhances chart clarity by displaying labels in a simplified and user-friendly format.
+- **Consistent axis presentation** - Ensures category labels follow a uniform formatting style across the chart.
+- **Flexible label rendering** - Demonstrates how to modify default axis label behavior without affecting the underlying data source.
+- **Enhanced data visualization** - Improves the overall appearance of charts by tailoring axis labels to application needs.
+- **Custom axis configuration** - Showcases advanced axis label customization techniques for category-based charts.
+- **Syncfusion Chart integration** - Demonstrates axis label formatting capabilities available in the Syncfusion Blazor Chart component.
+
+## Prerequisites
+
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
+
+## How to run the project
+
+**Visual Studio 2026**:
+
+* Checkout this project to a location in your disk.
+* Open the project (`RemoveComma.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `RemoveComma.csproj` file is located.
+* Restore the project dependencies:
+
+```bash
+dotnet restore
+```
+
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
+
+## Code example
+
+**Home.razor**:
 
 ```cshtml
 
@@ -74,11 +120,11 @@ Comparatively, the screenshots below illustrate the outcome of the preceding cod
 | ------ | ------ |
 |  ![Blazor chart before removing comma in indexed category axis labels](before-solution.png) |  ![Blazor chart after removing comma in indexed category axis labels](after-solution.png) | 
 
-**Conclusion**
+## Conclusion
 
-I hope you enjoyed learning how remove comma from axis label in Blazor Chart Component.
+We hope you enjoyed learning how remove comma from axis label in Blazor Chart component.
 
-You can refer to our [Blazor Chart feature tour](https://www.syncfusion.com/blazor-components/blazor-charts) page to know about its other groundbreaking feature representations and [documentation](https://blazor.syncfusion.com/documentation/chart/getting-started), and how to quickly get started for configuration specifications. You can also explore our [Blazor Chart example](https://blazor.syncfusion.com/demos/chart/line?theme=bootstrap5) to understand how to create and manipulate data.
+You can refer to our [Blazor Chart feature tour](https://www.syncfusion.com/blazor-components/blazor-charts) page to know about its other groundbreaking feature representations and [documentation](https://help.syncfusion.com/chart-sdk/blazor/charts/getting-started), and how to quickly get started for configuration specifications. You can also explore our [Blazor Chart example](https://blazor.syncfusion.com/demos/chart/line?theme=fluent2) to understand how to create and manipulate data.
 
 For current customers, you can check out our components from the [License and Downloads](https://www.syncfusion.com/sales/teamlicense) page. If you are new to Syncfusion, you can try our 30-day [free trial](https://www.syncfusion.com/downloads/blazor) to check out our other controls.
 
